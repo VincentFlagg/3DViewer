@@ -2,6 +2,17 @@
 
 All notable changes to 3D Viewer. Each version is also on the [Releases](https://github.com/VincentFlagg/3DViewer/releases) page and as a Docker tag: `ghcr.io/vincentflagg/3dviewer:<version>`.
 
+## 4.5.1 (2026-12-03)
+
+### Fixed
+- **GLB and glTF models are shown at their real size.** These files are in metres, and were shown as if in millimetres: a 70 mm part showed as 0.07 mm. They are now converted (a model more than 5 units across is still taken as millimetres, as some programs write them).
+- **3MF files in inches, centimetres or metres** are shown at their real size, and FBX files use the unit they state.
+
+### New
+- **Admin → Viewer defaults → Model files without units are in**: the unit of STL, OBJ, PLY and other files that do not state one. **Auto** (the default) takes millimetres, or metres for a model under 1 unit across.
+- **Show sizes in** (Admin → Viewer defaults) now has centimetres and metres too.
+- The info panel says when a model was scaled from another unit (**Units**: *File in metres*).
+
 ## 4.5.0 (2026-11-16)
 
 ### New
