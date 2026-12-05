@@ -5,7 +5,8 @@
 - new models turn up (uploaded, imported or copied in);
 - an [import from a link](Import-from-Link) finishes;
 - someone opens a [share link](Share-Links);
-- a scheduled [backup](Backups) fails.
+- a scheduled [backup](Backups) fails;
+- a new version of 3D Viewer is out (once per version; see [Updating](Updating#know-when-there-is-an-update)).
 
 **Public address of 3D Viewer** (optional, for example `https://3d.example.com`) is used for the links in messages, so they open 3D Viewer from wherever you read them.
 

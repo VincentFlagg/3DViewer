@@ -45,7 +45,7 @@ Supported formats: STL, 3MF, OBJ, PLY, STEP/IGES, GLB/GLTF, FBX, 3DS, COLLADA, U
 | [Thumbnails and previews](Thumbnails-and-Previews) | Background rendering, the cache and `CACHE_DIR` |
 | [Size limits](Size-Limits) | Upload, unpack and thumbnail limits |
 | [Backups](Backups) | Settings backups, automatic backups, moving to a new NAS |
-| [Updating](Updating) | New versions and pinning one |
+| [Updating](Updating) | Knowing when there's a new version, updating, and pinning one |
 | [Troubleshooting](Troubleshooting) | Logs and common problems |
 
 ## More
