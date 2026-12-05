@@ -4,7 +4,7 @@ Yes. Every feature works without paying. A donation of any amount gets a [suppor
 
 ### Do my models leave my network?
 
-No. 3D Viewer runs on your own NAS or server, and your models stay there; nothing is uploaded anywhere. It only connects out for what you set up yourself: [importing from a link](Import-from-Link), [notifications](Notifications), [single sign-on](Accounts-and-Sign-in#single-sign-on) and [printers](Printing).
+No. 3D Viewer runs on your own NAS or server, and your models stay there; nothing is uploaded anywhere. By default it makes one call to the internet: once a day it asks GitHub for the newest 3D Viewer release, sending nothing about your server. You can turn that off ([Updating](Updating#know-when-there-is-an-update)). Everything else it connects to is something you set up yourself: [importing from a link](Import-from-Link), [notifications](Notifications), [single sign-on](Accounts-and-Sign-in#single-sign-on) and [printers](Printing).
 
 ### Does it change my model files?
 
@@ -49,6 +49,10 @@ Yes: **Open in slicer** in the viewer opens Bambu Studio, OrcaSlicer, PrusaSlice
 ### Where are my settings kept?
 
 In the data folder (`/app/data/config.json`). Back them up in **Admin → Backup**. See [Backups](Backups).
+
+### How do I know there is a new version?
+
+**Admin → Support & ideas → Version and updates** shows the version you run and the newest release. When a newer release is out, an **Update available** tab appears under the top bar for the admin, and a notification can be sent. See [Updating](Updating#know-when-there-is-an-update).
 
 ### How do I update?
 

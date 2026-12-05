@@ -15,6 +15,7 @@ Most settings are changed on the [Admin page](Admin-Page) and stored in `/app/da
 | `RENDER_GPU` | `auto` | `auto`, `off` (CPU only) or `force`. See [GPU rendering](GPU-Rendering). |
 | `DISABLE_SERVER_RENDER` | `false` | Turns off the server renderer completely; browsers render thumbnails instead. |
 | `DISABLE_REMOTE_MOUNTS` | `false` | Turns off the root mount helper (no **Network shares** on the Admin page). |
+| `DISABLE_UPDATE_CHECK` | `false` | `true` turns off the daily check for a new release. It can also be turned off in **Admin → Support & ideas**. See [Updating](Updating#know-when-there-is-an-update). |
 | `AUTH_USER` / `AUTH_PASS` | unset | Optional HTTP basic authentication in front of the whole site. |
 | `MODELS_DIR` | unset | A folder added as the first library on the first start. |
 | `DATA_DIR` | `/app/data` | Settings (`config.json`), thumbnails and previews. |
