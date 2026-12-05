@@ -306,6 +306,8 @@ services:
     image: ghcr.io/vincentflagg/3dviewer:latest
     container_name: 3DViewer
     ports:
+      # NAS port : container port. If another app already uses 8733, change
+      # the first number to a free port (for example "8734:3000"); keep 3000.
       - "8733:3000"
     environment:
       - PORT=3000
@@ -338,6 +340,8 @@ services:
 ```
 
 1. Create a new Compose project and paste the file: **Dockhand** or the **Docker** app on UGREEN, **Container Manager → Project** on Synology, **Container Station → Applications** on QNAP. Change the `/app/data` volume to a folder that exists on your NAS (for example `/volume1/docker/3dviewer/data`, or `/share/Container/3dviewer/data` on QNAP), then deploy.
+
+   **Port:** 3D Viewer uses port `8733` on the NAS. If another app already uses that port, the container won't start (its log says the port is already allocated). Change `8733` in the `ports` line to a free port, for example `"8734:3000"`, and use that port in the addresses below. Keep `3000`, the port inside the container, as it is.
 2. Open `http://<nas-ip>:8733/admin` and create the admin password. (Or set `ADMIN_PASSWORD` in the stack's environment; that also resets a forgotten password.)
 3. Click **Add library**, then browse or search for the folder that holds your models and click **Use this folder**. Repeat for each share or drive.
 4. Open `http://<nas-ip>:8733` to browse the library. Thumbnails appear as the server renders them. The Admin page shows the progress.

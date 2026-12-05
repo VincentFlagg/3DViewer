@@ -9,7 +9,7 @@ Supported formats: STL, 3MF, OBJ, PLY, STEP/IGES, GLB/GLTF, FBX, 3DS, COLLADA, U
 1. [Install 3D Viewer](Installation) with Docker Compose.
 2. Follow the notes for your NAS: [UGREEN, Synology, QNAP or another Linux server](NAS-Setup).
 3. Open `/admin`, set the admin password and **Add library** for each folder of models.
-4. Browse at `http://<nas-ip>:8733`.
+4. Browse at `http://<nas-ip>:8733`. If another app already uses port 8733, pick a free one: see [Choosing another port](Installation#choosing-another-port).
 
 ## Using it
 

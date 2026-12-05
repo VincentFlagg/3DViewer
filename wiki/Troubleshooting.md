@@ -22,6 +22,7 @@ The browser is mixing old and new files. Hard-refresh: **Ctrl+Shift+R**, or **Cm
 
 ## The container won't start
 
+- **"port is already allocated"** (or "address already in use"): another app uses port 8733. Change the first number in the `ports` line to a free port. See [Choosing another port](Installation#choosing-another-port).
 - **An error about `/dev/dri`**: the NAS has no GPU device. Remove the `devices` lines from the Compose file.
 - **An error about a volume path**: a folder on the left side of a volume doesn't exist on the NAS. Create it, or fix the path. The `/app/data` folder must exist.
 - **It restarts over and over**: read the log for the reason. The health check marks the container unhealthy when the web server doesn't answer.

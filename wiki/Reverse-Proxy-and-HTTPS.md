@@ -2,6 +2,7 @@ To open 3D Viewer from outside your home, with a name like `https://3d.example.c
 
 ## Before you start
 
+- The examples forward to port `8733`, the default. If you [chose another port](Installation#choosing-another-port), use yours.
 - **Give it its own (sub)domain**, for example `3d.example.com`. 3D Viewer has to be served at the root of the address; a sub-path such as `example.com/3d/` does not work.
 - **Set `SESSION_COOKIE_SECURE=true`** in the Compose file once you open it over HTTPS, so the sign-in cookie is only sent over HTTPS.
 - **Remove the upload size limit** in the proxy, or uploads of large models fail (see below).

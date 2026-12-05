@@ -3,6 +3,8 @@ services:
     image: ghcr.io/vincentflagg/3dviewer:latest
     container_name: 3DViewer
     ports:
+      # NAS port : container port. If another app already uses 8733, change
+      # the first number to a free port (for example "8734:3000"); keep 3000.
       - "8733:3000"
     environment:
       - PORT=3000
