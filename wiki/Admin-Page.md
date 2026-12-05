@@ -48,6 +48,6 @@ Download a settings backup, restore from one, and automatic backups. See [Backup
 
 ## Support & ideas
 
-- **Version and updates**: the version this server runs, the newest release, **What's new**, **How to update**, **Check now**, and the **Check for updates** tick box. See [Updating](Updating#know-when-there-is-an-update).
+- **Version and updates**: the version this server runs, the newest release, **What's new**, **How to update**, **Check now**, the **Check for updates** tick box, and who sees the version at the bottom of the sidebar (the admin, accounts, visitors). See [Updating](Updating#know-when-there-is-an-update).
 - **Supporter license**: paste a supporter key to turn off the splash screen and the reminder. See [Supporter key](Supporter-Key).
 - **Ideas and bug reports**: links to Discussions and the issue forms.

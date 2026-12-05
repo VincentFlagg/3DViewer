@@ -6,7 +6,8 @@ Every version is listed on the [Releases](https://github.com/VincentFlagg/3DView
 
 - **This server runs**: the version of your image, for example `4.5.1`, or `4.5.1+2 (abc1234)` for a `:latest` build made 2 changes after release 4.5.1;
 - **Newest release**: the newest version on the [Releases](https://github.com/VincentFlagg/3DViewer/releases) page and its date, with **What's new** (its release notes) and **How to update** (this page);
-- **Check now**, to ask at once.
+- **Check now**, to ask at once;
+- who sees the version at the bottom of the main page's sidebar: the admin, signed-in accounts and visitors (people not signed in or on a share link) each have a tick box. By default the admin and accounts see it.
 
 Once a day the server asks GitHub for the newest release. It's one anonymous request for public information; nothing about your server or your models is sent. Untick **Check for updates** to stop it, or set `DISABLE_UPDATE_CHECK=true` in the Compose file to turn it off for good.
 

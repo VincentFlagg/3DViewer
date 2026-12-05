@@ -11,6 +11,8 @@ A library is a folder of models: a share, a volume, a USB drive or a [network sh
 - **Recently added**: the newest models of all libraries, by the date of the file.
 - For signed-in people: **My favourites**, **My prints**, each of their tags, **To print** and **Statistics**.
 
+At its bottom is the version of 3D Viewer, for the people the admin chooses (**Admin → Support & ideas**; by default the admin and signed-in accounts).
+
 Hide it with the button at the left of the top bar; on phones it opens as a drawer.
 
 ## Gallery
