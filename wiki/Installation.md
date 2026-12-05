@@ -10,6 +10,8 @@ services:
     image: ghcr.io/vincentflagg/3dviewer:latest
     container_name: 3DViewer
     ports:
+      # NAS port : container port. If another app already uses 8733, change
+      # the first number to a free port (for example "8734:3000"); keep 3000.
       - "8733:3000"
     environment:
       - PORT=3000
@@ -45,7 +47,7 @@ What each part does:
 
 | Part | Why |
 | --- | --- |
-| `ports: 8733:3000` | 3D Viewer opens at `http://<nas-ip>:8733`. Change `8733` if that port is taken. |
+| `ports: 8733:3000` | 3D Viewer opens at `http://<nas-ip>:8733`. The first number is the port on the NAS, the second the port inside the container. See [Choosing another port](#choosing-another-port). |
 | `PUID` / `PGID` | The user the app runs as. It needs write access to your model folders for uploads, notes and moves. See [NAS setup](NAS-Setup#permissions). |
 | `BROWSE_ROOTS` | The folders the Admin page may browse when you add a library. |
 | `/app/data` volume | Settings, accounts, thumbnails and previews. **Must be a folder on your NAS**, or everything is lost when the container is recreated. |
@@ -64,6 +66,19 @@ Create a new Compose project and paste the file:
 - **Any Linux**: save it as `docker-compose.yml` and run `docker compose up -d`.
 
 Change the `/app/data` volume to a folder that exists on your NAS (for example `/volume1/docker/3dviewer/data`, or `/share/Container/3dviewer/data` on QNAP), and follow the [notes for your NAS](NAS-Setup) before you deploy.
+
+### Choosing another port
+
+3D Viewer uses port `8733` on the NAS. If another app already uses it, the container won't start, and its log says the port is already allocated. Change the first number in the `ports` line to a port nothing else uses, for example:
+
+```yaml
+    ports:
+      - "8734:3000"
+```
+
+Keep `3000`, the port inside the container, as it is. Then use your port wherever this wiki says `8733`: `http://<nas-ip>:8734`, the [reverse proxy](Reverse-Proxy-and-HTTPS), [Home Assistant](Home-Assistant-and-API) and so on.
+
+To see which ports are taken, run `docker ps` over SSH (the **PORTS** column), or look at the port list of the NAS's Docker app.
 
 ## 3. First start
 
