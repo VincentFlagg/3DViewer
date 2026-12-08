@@ -2,6 +2,17 @@
 
 All notable changes to 3D Viewer. Each version is also on the [Releases](https://github.com/VincentFlagg/3DViewer/releases) page and as a Docker tag: `ghcr.io/vincentflagg/3dviewer:<version>`.
 
+## 4.5.2 (2026-12-08)
+
+### New
+- **Version and updates** (Admin → Support & ideas): the version this server runs and the newest release, with **What's new**, **How to update** and **Check now**. Once a day the server asks GitHub for the newest release (nothing about your server is sent); untick **Check for updates** to stop it, or set `DISABLE_UPDATE_CHECK=true`.
+- **Update available**: when a newer release is out, the admin sees a small tab under the top bar, and a notification can be sent (Admin → Notifications → *a new version of 3D Viewer is out*). Only published releases count, not rebuilds of `:latest`.
+- **The version at the bottom of the sidebar**, for the people you choose in Admin → Support & ideas (by default the admin and signed-in accounts).
+- `:latest` images now carry a version number too, for example `4.5.2+3 (abc1234)` for a build made 3 changes after 4.5.2.
+
+### Updated
+- The thumbnail renderer (puppeteer-core 26), and the e-mail and MQTT libraries.
+
 ## 4.5.1 (2026-12-03)
 
 ### Fixed

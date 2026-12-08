@@ -174,6 +174,7 @@ Want some models to try it out? Free STL files are available at [**short.ittechs
   - API tokens: every token people made, with **Remove**.
   - Automatic backups: on or off, every day or week, at what time, how many to keep, and the folder.
   - Access: turn editing on or off, change the admin password.
+  - Version and updates (**Support & ideas**): the version this server runs and the newest release, with **What's new** and **How to update**. Once a day the server asks GitHub for the newest release (nothing about the server is sent); untick **Check for updates** to stop it, or set `DISABLE_UPDATE_CHECK=true`. When a newer version is out, the admin sees a small **Update available** tab under the top bar, and a notification can be sent. Only published releases count: rebuilds of `:latest` between releases (Dependabot updates, fixes) carry a version such as `4.5.1+2 (abc1234)` and don't show the tab or send a notification. The next release (for example 4.5.2) does, once. The version is also shown at the bottom of the sidebar on the main page; tick who sees it there (the admin, signed-in accounts, visitors): by default the admin and accounts.
 - **Accounts.** The admin adds accounts on the Admin page. People sign in with the person button at the top of the main page and get their own:
   - **Favourites**: ☆ **Favourite** in the viewer; a star on the card;
   - **Tags**: type a tag under **Mine** in the viewer (Enter adds it; your earlier tags are suggested);
@@ -199,7 +200,7 @@ Want some models to try it out? Free STL files are available at [**short.ittechs
 - **Similar models.** The viewer lists models that look like the open one, from the whole library, with how alike they are (in %): copies saved under another name, other versions and remixes. The server works out the shape of every model in the background, after the thumbnails; it does not depend on names, size, position or how a model is turned.
 - **Editing many models at once.** Select models (or folders, for everything in them) and click **Edit…**: set or clear the series, replace or add to the description, set the licence (admin), and add or remove your own tags (everyone signed in).
 - **Licence.** Each model can carry a licence (for example CC BY-NC 4.0), shown in the viewer and editable with the description.
-- **Notifications.** **Admin → Notifications** sends a short message when new models turn up (uploaded, imported or copied in), an import from a link finishes, someone opens a share link, or a scheduled backup fails. Turn on one or more ways: **Telegram**, **Discord**, **e-mail** (any SMTP server), **ntfy** and **Gotify**, each with **Send a test**. Messages that come at the same time are sent together.
+- **Notifications.** **Admin → Notifications** sends a short message when new models turn up (uploaded, imported or copied in), an import from a link finishes, someone opens a share link, a scheduled backup fails, or a new version of 3D Viewer is out. Turn on one or more ways: **Telegram**, **Discord**, **e-mail** (any SMTP server), **ntfy** and **Gotify**, each with **Send a test**. Messages that come at the same time are sent together.
 - **Two-factor sign-in.** Anyone can turn on two-factor sign-in for themselves in the person menu at the top (the admin too): scan the code with an authenticator app (Google Authenticator, Microsoft Authenticator, Authy, 1Password…), and signing in then also asks for its 6-digit code. Eight recovery codes, each usable once, are given for a lost phone. The admin can require it for every account (each sets it up the next time they sign in) and can turn it off for an account that lost its phone. A lost admin phone: set `ADMIN_RESET_2FA=true` in the container settings once.
 - **Single sign-on.** People can sign in with your login provider (Authelia, Authentik, Keycloak, Zitadel, Pocket ID… anything with OpenID Connect) as well as with a user name and password. Set it up in **Admin → Single sign-on**: the issuer URL, client ID and secret of an application you add in the provider, with the redirect URI shown there. Accounts are made the first time someone signs in, unless you turn that off.
 - **API tokens and Home Assistant.** Signed-in accounts and the admin make tokens in the person menu → **API tokens**, read-only or with full access, for scripts and Home Assistant (see [Home Assistant and the API](#home-assistant-and-the-api)). A token acts as the person who made it; the admin sees and can remove every token.
@@ -386,6 +387,8 @@ services:
 
 Every version is listed on the [**Releases**](https://github.com/VincentFlagg/3DViewer/releases) page with what changed (also in the [CHANGELOG](CHANGELOG.md)). `:latest` always has the newest version; to stay on one version, use its number instead, for example `ghcr.io/vincentflagg/3dviewer:1.0.0`.
 
+**Admin → Support & ideas → Version and updates** shows the version you run and the newest release, and an **Update available** tab appears under the top bar for the admin when there is a newer one. Only published releases count: a newer `:latest` build between releases doesn't trigger it.
+
 Pull the new image and redeploy the project in Dockhand, Container Manager or Container Station, or run `docker compose pull && docker compose up -d`, then hard-refresh your browser (Ctrl+Shift+R, or Cmd+Shift+R on a Mac). Your libraries, settings, notes and thumbnails are kept.
 
 ## Size limits
@@ -433,6 +436,7 @@ If the cache folder runs out of space or reaches its quota (the log says *Cache 
 | `RENDER_GPU`    | `auto`           | `auto`, `off` (CPU only) or `force`.                          |
 | `DISABLE_SERVER_RENDER` | `false`  | Turns off the server renderer completely; browsers render thumbnails instead. |
 | `DISABLE_REMOTE_MOUNTS` | `false`  | Turns off the root mount helper (no Network shares on the Admin page). |
+| `DISABLE_UPDATE_CHECK` | `false`  | `true` turns off the daily check for a new 3D Viewer release (the only call to the internet made by default). Also a tick box in Admin → Support & ideas. |
 | `AUTH_USER` / `AUTH_PASS` | unset  | Optional HTTP basic auth in front of the whole site.          |
 | `MODELS_DIR`    | unset            | Optional folder added as the first library on first start.    |
 | `DATA_DIR`      | `/app/data`      | Settings (`config.json`), thumbnails and previews.            |
