@@ -79,6 +79,8 @@ Admins can edit these files, or add a `README.md` to any folder with **Add info*
 
 ## PDF manuals and instructions
 
+> This update was created because sometimes, when searching for the instructions of a model, we need to go directly to the folder to open the PDF instructions. This way, we don't need to open the folder or fish for it.
+
 PDF files are listed under **Documents** at the top of the info panel, with their size:
 
 - the PDFs in the folder;
