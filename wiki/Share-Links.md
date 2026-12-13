@@ -16,11 +16,13 @@ By default visitors can also use the tools and download. To keep the page simple
 | Option | What it hides |
 | --- | --- |
 | **Tools and Prepare** | Measure, cut, export… |
-| **Model info** | Size, dimensions, pictures, similar models |
+| **Model info** | Size, dimensions, pictures, documents (PDFs), similar models |
 | **View controls** | Light, orientation, wireframe, grid |
 | **Download buttons** | The download buttons and the zip download |
 
 The dialog starts from the defaults the admin sets in **Admin → Accounts → Share links**. Links made before this option existed follow those defaults too.
+
+Visitors can read the PDF manuals of a shared model or folder; leaving out the download buttons hides the PDF's download button too.
 
 The model is still sent to the visitor's browser to show it in 3D. Leaving out the download buttons keeps the page simple, but cannot stop someone determined from saving the file.
 

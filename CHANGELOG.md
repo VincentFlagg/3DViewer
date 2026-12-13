@@ -2,6 +2,11 @@
 
 All notable changes to 3D Viewer. Each version is also on the [Releases](https://github.com/VincentFlagg/3DViewer/releases) page and as a Docker tag: `ghcr.io/vincentflagg/3dviewer:<version>`.
 
+## 4.5.3 (2026-12-13)
+
+### New
+- **PDF manuals and instructions.** PDFs in a model's folder (or in its `docs`, `instructions`, `manual` or `guide` sub-folder) are listed under **Documents** in the folder's info panel and in the model's panel, and open in a pop-up viewer with pages, zoom, search and download, also on phones. *This update was created because sometimes, when searching for the instructions of a model, we need to go directly to the folder to open the PDF instructions. This way, we don't need to open the folder or fish for it.*
+
 ## 4.5.2 (2026-12-08)
 
 ### New

@@ -77,6 +77,28 @@ A folder's `README.txt`, `notes.md` and other `.txt` or `.md` files show in a pa
 
 Admins can edit these files, or add a `README.md` to any folder with **Add info**.
 
+## PDF manuals and instructions
+
+> This update was created because sometimes, when searching for the instructions of a model, we need to go directly to the folder to open the PDF instructions. This way, we don't need to open the folder or fish for it.
+
+PDF files are listed under **Documents** at the top of the info panel, with their size:
+
+- the PDFs in the folder;
+- the PDFs in a sub-folder named `docs`, `doc`, `documents`, `documentation`, `instructions`, `manual`, `manuals`, `guide`, `guides`, `assembly` or `pdf`;
+- in a download's `files` or `models` folder, the PDFs of the folder above it too.
+
+Click one to read it in a pop-up, without leaving the page:
+
+- **‹ ›** or the page number to move between pages;
+- **− +** to zoom, **↔** to fit the page to the width;
+- the search box finds words in the document (**Enter** for the next match, **Shift+Enter** for the previous one);
+- **Download**, or **Open in a new tab** to print it with the browser;
+- **Esc** or **✕** closes it.
+
+It works the same on phones, full screen. A PDF protected with a password can't be shown; download it instead.
+
+In the viewer, a model's panel lists its own PDF (`benchy.pdf` or `benchy_assembly.pdf` for `benchy.stl`) and the folder's general ones (named after no model). See [Viewer](Viewer#pictures-and-notes).
+
 ## Statistics
 
 Signed-in people open **Statistics** in the sidebar:
