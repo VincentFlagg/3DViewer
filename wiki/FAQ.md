@@ -14,6 +14,10 @@ No. Orientation, names, descriptions and series are stored next to the model in 
 
 STL, 3MF, OBJ, PLY, GLB/GLTF, FBX, 3DS, COLLADA, USD/USDZ, STEP/IGES, Blender, Lychee and G-code. See [Supported formats](Supported-Formats).
 
+### Can it show PDF manuals?
+
+Yes. PDFs in a model's folder (or in its `docs`, `instructions` or `manual` sub-folder) are listed in the info panel and the model's panel, and open in a pop-up viewer. See [PDF manuals and instructions](Gallery-and-Browsing#pdf-manuals-and-instructions).
+
 ### Can it show colours and textures?
 
 Yes, as they are stored in the file. GLB is the best format for that. See [Colours, materials and textures](Colours-Materials-and-Textures).

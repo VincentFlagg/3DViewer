@@ -61,6 +61,7 @@ For 3MF projects from Bambu Studio, OrcaSlicer and PrusaSlicer, the viewer lists
 
 - A strip of the model's pictures; click one to open it full size, or use one as the cover.
 - Notes named after the model (`benchy.txt`) show in the panel.
+- **Documents**: the model's PDF manual (`benchy.pdf`) and the folder's general PDFs; click one to read it in a pop-up. See [PDF manuals and instructions](Gallery-and-Browsing#pdf-manuals-and-instructions).
 - Display name, description, series and licence (editable by the admin).
 - For signed-in people: **☆ Favourite**, tags under **Mine**, the print log and **+ To print**. See [Accounts and sign-in](Accounts-and-Sign-in).
 
