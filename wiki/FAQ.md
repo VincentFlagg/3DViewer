@@ -20,7 +20,7 @@ Yes. PDFs in a model's folder (or in its `docs`, `instructions` or `manual` sub-
 
 ### Can it show colours and textures?
 
-Yes, as they are stored in the file. GLB is the best format for that. See [Colours, materials and textures](Colours-Materials-and-Textures).
+Yes, as they are stored in the file. GLB is the best format for that. You can switch them off with **Colours** in the viewer's toolbar, and hide the parts of one material in the panel's **Materials** list. See [Colours, materials and textures](Colours-Materials-and-Textures).
 
 ### Does it work on my phone?
 
