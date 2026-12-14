@@ -26,6 +26,10 @@ Yes, as they are stored in the file. GLB is the best format for that. See [Colou
 
 Yes, in any modern browser. You can also [install it as an app](Install-as-an-App), and view models in AR at their real size.
 
+### My phone shows a big empty space above a folder
+
+This happened in 4.5.3 after opening a PDF and pressing back: the PDF viewer's styles moved the hidden menu into the page, and only a reload fixed it. Update to 4.5.4 or later (see [Updating](Updating)), then reload the page once on the phone.
+
 ### Which NAS does it run on?
 
 UGREEN, Synology and QNAP are tested; any Linux server or PC with Docker works, on amd64 or arm64. See [NAS setup](NAS-Setup).
