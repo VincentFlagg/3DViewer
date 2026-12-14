@@ -2,6 +2,11 @@
 
 All notable changes to 3D Viewer. Each version is also on the [Releases](https://github.com/VincentFlagg/3DViewer/releases) page and as a Docker tag: `ghcr.io/vincentflagg/3dviewer:<version>`.
 
+## 4.6.0 (2026-12-14)
+
+### New
+- **Materials and textures on or off.** For a model with colours or textures of its own (3MF, OBJ with MTL, GLB/glTF, FBX, STEP…), **Colours** in the viewer's bottom toolbar switches them off (the whole model in the plain model colour) and back on. With 2 or more materials, the viewer panel lists them under **Materials**, each with its colour (or a bit of its texture), its name and a tick box to show or hide the parts that use it; **Show all** brings them back. *Added at a user's request, to look at one part of a model at a time, or at its shape without the colours.*
+
 ## 4.5.4 (2026-12-14)
 
 ### Fixed

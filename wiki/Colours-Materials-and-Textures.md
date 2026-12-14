@@ -50,6 +50,10 @@ A model without a material of its own, or with only plain white or grey material
 
 A texture that can't be found is left out, so the model isn't drawn black. The rest of its materials are still shown.
 
+## Turning them off
+
+**Colours** in the viewer's bottom toolbar shows the model without its colours and textures, and the **Materials** list in the viewer panel hides or shows the parts of each material. See [Viewer](Viewer#materials-and-textures-on-or-off).
+
 ## Large models
 
 Large models get a compressed preview that the viewer loads first. The preview keeps the textures, at up to 2048 px. For 3MF projects, **Show plates and colours** loads the full file with the slicer's plates and filament colours. Downloads always give you the original file.
