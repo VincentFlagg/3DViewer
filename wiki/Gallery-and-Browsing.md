@@ -93,7 +93,7 @@ Click one to read it in a pop-up, without leaving the page:
 - **− +** to zoom, **↔** to fit the page to the width;
 - the search box finds words in the document (**Enter** for the next match, **Shift+Enter** for the previous one);
 - **Download**, or **Open in a new tab** to print it with the browser;
-- **Esc** or **✕** closes it.
+- **Esc**, **✕** or the **back** button (of the browser or the phone) closes it, and you stay in the folder.
 
 It works the same on phones, full screen. A PDF protected with a password can't be shown; download it instead.
 
