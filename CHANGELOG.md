@@ -2,6 +2,13 @@
 
 All notable changes to 3D Viewer. Each version is also on the [Releases](https://github.com/VincentFlagg/3DViewer/releases) page and as a Docker tag: `ghcr.io/vincentflagg/3dviewer:<version>`.
 
+## 4.5.4 (2026-12-14)
+
+### Fixed
+- **Big empty space on phones after opening a PDF.** After a PDF had been opened and the back button pressed, a folder could show a screen-high empty space above its models until the page was reloaded. The PDF viewer's own styles were changing the app's sidebar; they now apply only inside the PDF pop-up. *This fix was made because, on a phone, going back from a PDF left the folder looking empty (a black screen with the models pushed far down), and only a reload brought it back.*
+- **The back button closes an open PDF** and stays in the folder or model, as phones expect, instead of going to the previous folder with the PDF still on top.
+- Closing a PDF opened from a model no longer lets the page behind the 3D viewer scroll.
+
 ## 4.5.3 (2026-12-13)
 
 ### New
