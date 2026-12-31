@@ -2,6 +2,12 @@
 
 All notable changes to 3D Viewer. Each version is also on the [Releases](https://github.com/VincentFlagg/3DViewer/releases) page and as a Docker tag: `ghcr.io/vincentflagg/3dviewer:<version>`.
 
+## 4.6.1 (2026-12-31)
+
+### Updated
+- **E-mail notifications** use nodemailer 11, which no longer repairs malformed addresses. Write the **From** and **To** addresses in full (for example `3D Viewer <me@example.com>`). If **From** is empty, the SMTP user is used as the sender, so with an SMTP login that is not an e-mail address (an API key, for example), fill in **From**. Use **Send a test** in Admin → Notifications to check.
+- The 3D library (three.js 0.188), the thumbnail renderer (puppeteer-core 26.3), MQTT, FTP and other libraries.
+
 ## 4.6.0 (2026-12-14)
 
 ### New
