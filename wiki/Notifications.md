@@ -18,7 +18,7 @@ Turn on one or more, and use **Send a test** to check each.
 | --- | --- |
 | **Telegram** | A bot token (from @BotFather) and the chat ID. |
 | **Discord** | A webhook URL (channel settings → Integrations → Webhooks). |
-| **E-mail** | Any SMTP server: host, port, user, password, from and to. |
+| **E-mail** | Any SMTP server: host, port, user, password, from and to. Write the addresses in full (for example `3D Viewer <me@example.com>`); from 4.6.1 a malformed address is refused. With an empty **From** the SMTP user is the sender, so fill in **From** when the user is not an e-mail address. |
 | **ntfy** | The topic URL (for example `https://ntfy.sh/my-3dviewer-x7k2`), and an access token if the topic is protected. |
 | **Gotify** | The server URL and an app token. |
 
